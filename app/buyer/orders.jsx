@@ -25,7 +25,7 @@ export default function BuyerOrdersScreen() {
   const [paymentState, setPaymentState] = useState({});
   const [cardNumber, setCardNumber] = useState("");
   const [paymentStage, setPaymentStage] = useState("method");
-  const paymentStorageKey = useMemo(() => (buyerId ? `agrispark-paid-orders:${buyerId}` : ""), [buyerId]);
+  const paymentStorageKey = useMemo(() => (buyerId ? `agrimarket-paid-orders:${buyerId}` : ""), [buyerId]);
 
   const loadOrders = useCallback(async () => {
     try {

@@ -1,11 +1,11 @@
 module.exports = () => ({
   owner: "chekole",
-  name: "AgriSpark-app",
-  slug: "agrispark-project",
+  name: "AgriMarket-app",
+  slug: "agrimarket-project",
   version: "1.0.0",
   orientation: "portrait",
   icon: "./assets/images/logo-5.png",
-  scheme: "agrispark",
+  scheme: "agrimarket",
   userInterfaceStyle: "automatic",
   newArchEnabled: true,
   updates: {
@@ -17,14 +17,14 @@ module.exports = () => ({
   },
   ios: {
     supportsTablet: true,
-    bundleIdentifier: "com.agrispark.app",
+    bundleIdentifier: "com.agrimarket.app",
     infoPlist: {
-      NSPhotoLibraryUsageDescription: "AgriSpark needs access to your photo library so you can upload profile and product images.",
-      NSCameraUsageDescription: "AgriSpark needs camera access if you choose to take a new photo.",
+      NSPhotoLibraryUsageDescription: "AgriMarket needs access to your photo library so you can upload profile and product images.",
+      NSCameraUsageDescription: "AgriMarket needs camera access if you choose to take a new photo.",
     },
   },
   android: {
-    package: "com.agrispark.app",
+    package: "com.agrimarket.app",
     permissions: ["READ_MEDIA_IMAGES", "READ_EXTERNAL_STORAGE", "CAMERA"],
     softwareKeyboardLayoutMode: "resize",
     adaptiveIcon: {
@@ -46,8 +46,8 @@ module.exports = () => ({
     [
       "expo-image-picker",
       {
-        photosPermission: "AgriSpark needs access to your photo library so you can upload profile and product images.",
-        cameraPermission: "AgriSpark needs camera access if you choose to take a new photo.",
+        photosPermission: "AgriMarket needs access to your photo library so you can upload profile and product images.",
+        cameraPermission: "AgriMarket needs camera access if you choose to take a new photo.",
       },
     ],
     [

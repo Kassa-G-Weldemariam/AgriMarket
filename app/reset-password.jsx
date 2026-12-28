@@ -21,7 +21,7 @@ const ResetPasswordScreen = () => {
 
     try {
       const { error } = await supabase.auth.resetPasswordForEmail(trimmedEmail, {
-        redirectTo: "agrispark://new-password",
+        redirectTo: "agrimarket://new-password",
       });
 
       if (error) {

@@ -9,7 +9,7 @@ const Footer = ({ compact = false }) => {
 
 				{/* Title */}
 				<Text style={[styles.title, compact && styles.titleCompact]}>
-					Grow with AgriSpark
+					Grow with AgriMarket
 				</Text>
 
 				{/* Subtitle */}
@@ -21,7 +21,7 @@ const Footer = ({ compact = false }) => {
 				<View style={styles.chipRow}>
 					<View style={styles.chip}>
 						<Ionicons name="mail-outline" size={14} color="#1E7A35" />
-						<Text style={styles.chipText}>info@agrispark.com</Text>
+						<Text style={styles.chipText}>info@agrimarket.com</Text>
 					</View>
 
 					<View style={styles.chip}>

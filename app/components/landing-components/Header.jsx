@@ -31,7 +31,7 @@ const Header = () => {
               </View>
             </View>
             <View>
-              <Text style={styles.logoText}>AgriSpark</Text>
+              <Text style={styles.logoText}>AgriMarket</Text>
               <Text style={styles.brandSubText}>Secure . Verified</Text>
             </View>
           </View>

@@ -3,7 +3,7 @@ import { ActivityIndicator, Modal, Pressable, ScrollView, StatusBar, StyleSheet,
 import { useFocusEffect, useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
 import { fetchAdminReport } from "../../src/admin/adminService";
-import AgriSparkAIChatbot from "../../components/AgriSpark_chatbot";
+import AgriMarketAIChatbot from "../../components/AgriMarket_chatbot";
 
 export default function AdminReports() {
   const router = useRouter();
@@ -89,7 +89,7 @@ export default function AdminReports() {
             <Ionicons name="close" size={24} color="#F4F2EC" />
             <Text style={styles.modalCloseText}>Close</Text>
           </Pressable>
-          <AgriSparkAIChatbot autoGreeting={false} dashboardRole="admin" />
+          <AgriMarketAIChatbot autoGreeting={false} dashboardRole="admin" />
         </View>
       </Modal>
     </View>

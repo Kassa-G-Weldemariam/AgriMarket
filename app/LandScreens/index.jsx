@@ -13,7 +13,7 @@ import WorkGuidance from "../components/landing-components/WorkGuidance";
 import Location_inspiration from "../components/landing-components/Location_inspiration";
 import Testimonies from "../components/landing-components/Testimonies";
 import Footer from "../components/landing-components/Footer";
-import AgriSparkAIChatbot from "../../components/AgriSpark_chatbot";
+import AgriMarketAIChatbot from "../../components/AgriMarket_chatbot";
 
 export default function LandingPage() {
 	const insets = useSafeAreaInsets();
@@ -51,7 +51,7 @@ export default function LandingPage() {
 						<Ionicons name="close" size={24} color="#F4F2EC" />
 						<Text style={styles.modalCloseText}>Close</Text>
 					</Pressable>
-					<AgriSparkAIChatbot />
+					<AgriMarketAIChatbot />
 				</View>
 			</Modal>
 		</View>

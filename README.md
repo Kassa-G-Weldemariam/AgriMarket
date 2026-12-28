@@ -1,6 +1,6 @@
-# AgriSpark 🌾
+# AgriMarket 🌾
 
-AgriSpark is a mobile agricultural marketplace built with Expo and React Native that connects farmers, buyers, and administrators on a single platform. The system enables farmers to directly sell agricultural products, buyers to discover and purchase products, and administrators to monitor platform activities.
+AgriMarket is a mobile agricultural marketplace built with Expo and React Native that connects farmers, buyers, and administrators on a single platform. The system enables farmers to directly sell agricultural products, buyers to discover and purchase products, and administrators to monitor platform activities.
 
 The platform aims to reduce agricultural product waste, improve market access for farmers, and create a more efficient agricultural supply chain through digital technology.
 
@@ -39,9 +39,9 @@ The platform aims to reduce agricultural product waste, improve market access fo
 * Manage reports and issues
 * System administration dashboard
 
-### 🤖 AgriSpark AI Assistant
+### 🤖 AgriMarket AI Assistant
 
-AgriSpark AI is an integrated chatbot that assists users with:
+AgriMarket AI is an integrated chatbot that assists users with:
 
 * Application guidance and support
 * Product and order assistance
@@ -234,9 +234,9 @@ http://localhost:8080
 
 ## Project Goal
 
-AgriSpark aims to empower Ethiopian farmers through digital access to markets while helping buyers efficiently source agricultural products. The platform creates a transparent, scalable, and user-friendly ecosystem for agricultural commerce.
+AgriMarket aims to empower Ethiopian farmers through digital access to markets while helping buyers efficiently source agricultural products. The platform creates a transparent, scalable, and user-friendly ecosystem for agricultural commerce.
 
 
 ## For Information refer to the Documentation
 
-AgriSpark-Documentation.pdf
+AgriMarket-Documentation.pdf

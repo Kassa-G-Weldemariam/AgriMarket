@@ -13,7 +13,7 @@ import {
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { useFocusEffect, useRouter } from "expo-router";
-import AgriSparkAIChatbot from "../../components/AgriSpark_chatbot";
+import AgriMarketAIChatbot from "../../components/AgriMarket_chatbot";
 import { supabase } from "../../lib/supabaseClient";
 
 const lowStockThreshold = 5;
@@ -391,7 +391,7 @@ export default function FarmerHomeScreen() {
             <Ionicons name="close" size={24} color="#15351F" />
             <Text style={styles.modalCloseText}>Close</Text>
           </Pressable>
-          <AgriSparkAIChatbot autoGreeting dashboardRole="farmer" dashboardPage="Farmer Dashboard" />
+          <AgriMarketAIChatbot autoGreeting dashboardRole="farmer" dashboardPage="Farmer Dashboard" />
         </View>
       </Modal>
     </Fragment>

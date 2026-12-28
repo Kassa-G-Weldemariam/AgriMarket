@@ -2,7 +2,7 @@ import { useCallback, useMemo, useState } from "react";
 import { View, Text, StyleSheet, Pressable, StatusBar, ScrollView, ActivityIndicator, Image, Modal } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
-import AgriSparkAIChatbot from "../../components/AgriSpark_chatbot";
+import AgriMarketAIChatbot from "../../components/AgriMarket_chatbot";
 import { fetchAdminDashboardStats, fetchAdminProfile } from "../../src/admin/adminService";
 
 export default function AdminHome() {
@@ -189,7 +189,7 @@ export default function AdminHome() {
             <Ionicons name="close" size={24} color="#F4F2EC" />
             <Text style={styles.modalCloseText}>Close</Text>
           </Pressable>
-          <AgriSparkAIChatbot autoGreeting dashboardRole="admin" dashboardPage="Admin Dashboard" />
+          <AgriMarketAIChatbot autoGreeting dashboardRole="admin" dashboardPage="Admin Dashboard" />
         </View>
       </Modal>
     </View>

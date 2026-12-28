@@ -1,4 +1,4 @@
-// AgriSpark_chatbot.native.jsx
+// AgriMarket_chatbot.native.jsx
 // React Native compatible — requires:
 //   expo install expo-linear-gradient
 //   npx expo install @react-native-async-storage/async-storage  (if you want persistence)
@@ -24,7 +24,7 @@ import {
   PRICES, CAT_EMOJI, CAT_COLOR, CATS, trendColor,
   LANGS, UI, QUICK_LABEL,
   GROQ_MODEL, GEMINI_MODEL, buildSystemPrompt,
-} from "./agriSparkData";
+} from "./agriMarketData";
 const EXTRA = Constants.expoConfig?.extra ?? Constants.manifest?.extra ?? {};
 const GROQ_API_KEY =
   process.env.EXPO_PUBLIC_GROQ_API_KEY ??
@@ -278,7 +278,7 @@ function MessageBubble({ role, content, timestamp }) {
               <View style={{ width: 20, height: 20, borderRadius: 8, backgroundColor: C.green100, alignItems: "center", justifyContent: "center", borderWidth: 1, borderColor: "#CDEBD8" }}>
                 <Ionicons name="sparkles" size={11} color={C.green700} />
               </View>
-              <Text style={{ color: C.green700, fontSize: 10, fontWeight: "800", letterSpacing: 0.5, textTransform: "uppercase" }}>AgriSpark AI</Text>
+              <Text style={{ color: C.green700, fontSize: 10, fontWeight: "800", letterSpacing: 0.5, textTransform: "uppercase" }}>AgriMarket AI</Text>
             </View>
             <BoldText text={content} style={{ fontSize: 13.1, lineHeight: 20, color: C.text }} />
           </View>
@@ -345,7 +345,7 @@ function SuggestionChips({ chips, onSelect }) {
 }
 
 // ─── MAIN COMPONENT ──────────────────────────────────────────────
-export default function AgriSparkAIChatbot({ autoGreeting = true, dashboardRole = null, dashboardPage = null, bottomInset = 0 }) {
+export default function AgriMarketAIChatbot({ autoGreeting = true, dashboardRole = null, dashboardPage = null, bottomInset = 0 }) {
   const [lang,            setLang]            = useState("en");
   const [tab,             setTab]             = useState("chat");
   const [messages,        setMessages]        = useState([]);
@@ -556,7 +556,7 @@ export default function AgriSparkAIChatbot({ autoGreeting = true, dashboardRole 
         <View style={{ flexDirection: "row", alignItems: "center", gap: 10, marginBottom: 10 }}>
           <ChatMark kind="assistant" size={38} />
           <View style={{ flex: 1 }}>
-            <Text style={{ color: C.text, fontWeight: "900", fontSize: 15 }}>AgriSpark AI</Text>
+            <Text style={{ color: C.text, fontWeight: "900", fontSize: 15 }}>AgriMarket AI</Text>
             <View style={{ flexDirection: "row", alignItems: "center", gap: 6, marginTop: 2 }}>
               <View style={{ width: 7, height: 7, borderRadius: 4, backgroundColor: C.green400 }} />
               <Text style={{ color: C.green600, fontSize: 10 }}>{t.tagline}</Text>

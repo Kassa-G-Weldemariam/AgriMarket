@@ -13,7 +13,7 @@ import {
 } from "react-native";
 import { useFocusEffect, useRouter } from "expo-router";
 import { Ionicons } from "@expo/vector-icons";
-import AgriSparkAIChatbot from "../../components/AgriSpark_chatbot";
+import AgriMarketAIChatbot from "../../components/AgriMarket_chatbot";
 import SearchBar from "../../src/buyer/components/SearchBar";
 import CategoryTabs from "../../src/buyer/components/CategoryTabs";
 import ProductCard from "../../src/buyer/components/ProductCard";
@@ -285,7 +285,7 @@ export default function BuyerHomeScreen() {
             <Ionicons name="close" size={24} color="#15351F" />
             <Text style={styles.modalCloseText}>Close</Text>
           </Pressable>
-          <AgriSparkAIChatbot autoGreeting dashboardRole="buyer" dashboardPage="Buyer Dashboard" />
+          <AgriMarketAIChatbot autoGreeting dashboardRole="buyer" dashboardPage="Buyer Dashboard" />
         </View>
       </Modal>
     </View>

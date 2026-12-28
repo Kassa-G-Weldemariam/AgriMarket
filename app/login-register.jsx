@@ -338,7 +338,7 @@ export default function LoginRegisterScreen() {
             <View style={styles.logoWrap}>
               <Ionicons name="leaf" size={20} color="#1E7A35" />
             </View>
-            <Text style={styles.brandText}>AgriSpark</Text>
+            <Text style={styles.brandText}>AgriMarket</Text>
           </View>
           <Text style={styles.secureText}>Secure • Verified</Text>
         </View>
@@ -349,7 +349,7 @@ export default function LoginRegisterScreen() {
             source={require("../assets/images/bruna-branco.jpg")}
             style={styles.heroImage}
           />
-          <Text style={styles.heroTitle}>Welcome to AgriSpark</Text>
+          <Text style={styles.heroTitle}>Welcome to AgriMarket</Text>
           <Text style={styles.heroSubtitle}>
             Connect directly with verified farmers and buyers.
           </Text>

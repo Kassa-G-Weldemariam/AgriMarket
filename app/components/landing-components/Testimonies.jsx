@@ -6,7 +6,7 @@ const Testimonies = () => {
 	const reviews = [
 		{
 			type: "Farmer Testimonial",
-			quote: "AgriSpark helped me sell directly and improve my income.",
+			quote: "AgriMarket helped me sell directly and improve my income.",
 			author: "Abebe T.",
 			place: "Gondar",
 		},

@@ -155,7 +155,7 @@ export default function PublicProductsScreen() {
         ListHeaderComponent={
           <View style={styles.topShell}>
             <View style={styles.heroCard}>
-              <Text style={styles.heroMiniTitle}>AGRISPARK MARKETPLACE</Text>
+              <Text style={styles.heroMiniTitle}>AGRIMARKET MARKETPLACE</Text>
               <View style={styles.searchBar}>
                 <Ionicons name="search" size={18} color="#7A8E81" />
                 <TextInput
