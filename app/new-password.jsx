@@ -155,6 +155,8 @@ export default function NewPasswordScreen() {
               secureTextEntry={!showPassword}
               value={newPassword}
               onChangeText={setNewPassword}
+              autoCapitalize="none"
+              autoCorrect={false}
               editable={!loading}
             />
             <Pressable onPress={() => setShowPassword(!showPassword)}>
@@ -174,6 +176,8 @@ export default function NewPasswordScreen() {
               secureTextEntry={!showPassword}
               value={confirmPassword}
               onChangeText={setConfirmPassword}
+              autoCapitalize="none"
+              autoCorrect={false}
               editable={!loading}
             />
             <Pressable onPress={() => setShowPassword(!showPassword)}>
