@@ -72,8 +72,8 @@ export default function NewPasswordScreen() {
       return;
     }
 
-    if (newPassword.length < 4) {
-      Alert.alert("Weak password", "Password must be at least 4 characters.");
+    if (newPassword.length < 6) {
+      Alert.alert("Weak password", "Password must be at least 6 characters.");
       return;
     }
 
