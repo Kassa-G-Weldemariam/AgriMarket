@@ -188,7 +188,7 @@ EXPO_PUBLIC_GEMINI_API_KEY=your_gemini_api_key
 Useful commands:
 
 ```bash
-npm expo start
+npx expo start
 ```
 
 ```bash
