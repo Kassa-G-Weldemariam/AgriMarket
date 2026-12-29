@@ -46,7 +46,9 @@ export default function BuyerHomeScreen() {
   const [hasMore, setHasMore] = useState(true);
   const [chatOpen, setChatOpen] = useState(false);
   const profileLoadInFlightRef = useRef(false);
-  const productsLoadInFlightRef = useRef(false);
+  const productsRequestIdRef = useRef(0);
+  const loadingProductsRef = useRef(false);
+  const loadingMoreRef = useRef(false);
 
   const loadBuyerProfile = useCallback(async () => {
     if (profileLoadInFlightRef.current) return;
@@ -65,15 +67,25 @@ export default function BuyerHomeScreen() {
   const loadProducts = useCallback(
     async ({ reset = false, nextPage = 0 } = {}) => {
       const shouldReset = reset || nextPage === 0;
-
-      if (productsLoadInFlightRef.current && shouldReset) {
+      if (!shouldReset && (loadingProductsRef.current || loadingMoreRef.current)) {
         return;
       }
 
+      const requestId = shouldReset
+        ? ++productsRequestIdRef.current
+        : productsRequestIdRef.current;
+
+      if (shouldReset) {
+        loadingProductsRef.current = true;
+        loadingMoreRef.current = false;
+      } else {
+        loadingMoreRef.current = true;
+      }
+
       try {
-        productsLoadInFlightRef.current = true;
         if (shouldReset) {
           setLoading(true);
+          setLoadingMore(false);
         } else {
           setLoadingMore(true);
         }
@@ -87,20 +99,30 @@ export default function BuyerHomeScreen() {
           offset: nextPage * pageSize,
         });
 
+        if (requestId !== productsRequestIdRef.current) return;
+
         setProducts((current) => (shouldReset ? rows : [...current, ...rows]));
         setPage(nextPage);
         setHasMore(rows.length === pageSize);
       } catch (loadError) {
+        if (requestId !== productsRequestIdRef.current) return;
+
         setError(loadError?.message || "Could not load products right now.");
         if (shouldReset) {
           setProducts([]);
           setHasMore(false);
         }
       } finally {
-        productsLoadInFlightRef.current = false;
-        setLoading(false);
-        setRefreshing(false);
-        setLoadingMore(false);
+        if (requestId === productsRequestIdRef.current) {
+          if (shouldReset) {
+            loadingProductsRef.current = false;
+          } else {
+            loadingMoreRef.current = false;
+          }
+          setLoading(false);
+          setRefreshing(false);
+          setLoadingMore(false);
+        }
       }
     },
     [activeCategory, searchQuery]
